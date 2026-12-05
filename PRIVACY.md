@@ -1,22 +1,23 @@
 # Privacy
 
-This app collects nothing.
+The app has no developer-operated service, analytics, crash reporting, ads or third-party SDKs.
+It connects to the SuperMealPlanner server you choose. Your household runs that server.
 
-There is no account, no server of ours, no analytics, no crash reporting, no advertising identifier
-and no third-party SDK. The app talks to exactly one host: the SuperMealPlanner server whose address
-you typed when you paired the phone, which is yours or your household's.
+When you pair, the app sends the code and your phone's name to that server. While paired, it sends
+your shopping changes, recipe votes and any entries you choose to log, such as weight and waist
+measurements. Your household manages the data on its server. Ask the server administrator to
+delete any records you want removed.
 
-What is stored on the phone:
+The app stores the following on your phone.
 
-- the bearer token for that server, in the iOS keychain;
-- the server's address and the name of the household, so the app can open;
-- the last answer from each screen, so the app works without a signal and the widget has something
-  to show.
+- The token for that server, in the iOS keychain.
+- The server address and details of the paired household and phone.
+- Recent server responses, so the app and its widget can show information offline.
 
-**Try the demo** shows an invented household that is built into the app. It is not fetched from
-any server, and no token is created for it.
+**Try the demo** uses sample data built into the app. It works offline and needs no token.
 
-Deleting the app, or unpairing in **Me → Server**, removes all of it from the phone. Nothing is sent
-anywhere else, by anyone, at any time.
+To clear the pairing and saved responses on the phone, open **Me > Server** and tap **Unpair this phone**.
+To revoke a phone's access on the server, unpair it under **Me > Paired phones** or use `/devices` in
+the household's Telegram bot. Revoking a phone keeps existing meal plans and log entries on the server.
 
-Questions: open an issue at https://github.com/GeiserX/supermealplanner-ios/issues
+For privacy questions, open an issue at https://github.com/GeiserX/supermealplanner-ios/issues
