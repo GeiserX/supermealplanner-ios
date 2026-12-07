@@ -13,7 +13,7 @@ settings:
   base:
     # Version and build number live only here. A merge that bumps MARKETING_VERSION is released to
     # TestFlight by release.yml, which sets the build number to the commit count of main.
-    MARKETING_VERSION: 0.3.2
+    MARKETING_VERSION: 0.3.3
     CURRENT_PROJECT_VERSION: 1
     DEVELOPMENT_TEAM: 624WUVM8B4
     SWIFT_VERSION: "5.0"
@@ -38,6 +38,7 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
+        NSLocalNetworkUsageDescription: Comidas connects to your household's SuperMealPlanner server over your local network.
         LSApplicationCategoryType: public.app-category.food-and-drink
         UILaunchScreen:
           UIColorName: LaunchBackground
