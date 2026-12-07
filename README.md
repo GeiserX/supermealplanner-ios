@@ -110,8 +110,8 @@ from.
 
 This app needs a SuperMealPlanner server the phone can reach. If you do not have a machine for it yet, these can host it:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a VPS to run the SuperMealPlanner server this app talks to; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
-- **[Railway](https://railway.com?referralCode=QfZlHJ)** — hosts the server for you, with a volume for its data folder; **$20 credit** when you upgrade to a paid plan.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a VPS to run the SuperMealPlanner server this app talks to; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
+- **[Railway](https://railway.com?referralCode=QfZlHJ)** — hosts the server for you, with a volume for its data folder; **$20 credit** when you sign up through this link as a new Railway user and upgrade to a paid plan.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
