@@ -106,6 +106,17 @@ xcodebuild test -project SuperMealPlanner.xcodeproj -scheme SuperMealPlanner \
 It walks every tab and attaches a screenshot of each, which is where the App Store screenshots come
 from.
 
+## Useful tools & discounts
+
+This app needs a SuperMealPlanner server the phone can reach. If you do not have a machine for it yet, these can host it:
+
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a VPS to run the SuperMealPlanner server this app talks to; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
+- **[Railway](https://railway.com?referralCode=QfZlHJ)** — hosts the server for you, with a volume for its data folder; **$20 credit** when you sign up through this link as a new Railway user and upgrade to a paid plan.
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
+
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
+
 ## Licence
 
 MPL-2.0. See [LICENSE](LICENSE). The server is AGPL-3.0-or-later; this app is a separate
